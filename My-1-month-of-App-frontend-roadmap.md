@@ -1,0 +1,1 @@
+### Task 1: I have joined our group meeting, and I decided to create a mobile app frontend as my team project.
